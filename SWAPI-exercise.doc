@@ -1,0 +1,210 @@
+<!-- Basic Tasks -->
+1. 
+{
+  allFilms{
+    films{
+      title
+    }
+  }
+}
+2. 
+    <!-- Step #1 -->
+{
+  allPeople{
+    people{
+      name
+      id
+    }
+  }
+}
+    <!-- Step #2 -->
+{
+  person(id:"cGVvcGxlOjE=") {
+    name
+  }
+}
+3. 
+{
+  allPlanets(first: 5) {
+    planets{
+      name
+    }
+  }
+}
+4. 
+{
+ allStarships(first: 3) {
+  starships {
+    name
+    model
+  }
+} 
+}
+<!-- Intermediate Tasks -->
+1. 
+{
+  allPeople(first: 5) {
+    people {
+      name
+      starshipConnection {
+        starships {
+          name
+        }
+      }
+    }
+  }
+}
+2. 
+{
+  allSpecies(first: 5) {
+    species {
+      name 
+      language
+    }
+  }
+}
+3. 
+{
+  allPlanets(first: 5){
+    planets{
+      name
+      climates
+    }
+  }
+}
+4. 
+{
+  allVehicles(first: 3) {
+    vehicles{
+      name
+      costInCredits
+    }
+  }
+}
+<!-- Advanced Tasks -->
+1. 
+    <!-- Step #1 -->
+{
+  allFilms{
+    films{
+      title
+      id
+    }
+  }
+}
+    <!-- Step #2 -->
+{
+  film(id: "ZmlsbXM6MQ=="){
+    title
+    characterConnection{
+      characters{
+        name
+      }
+    }
+  }
+}
+2. 
+{
+  allPeople(first: 20){
+    people{
+      name
+      filmConnection{
+        films {
+          title
+        }
+      }
+    }
+  }
+}
+3. 
+{
+  allFilms{
+    films{
+      title
+      characterConnection{
+        totalCount
+      }
+    }
+  }
+}
+<!-- Complex Tasks -->
+1. 
+    <!-- Part #1 -->
+{
+  allPeople(first: 20){
+    people{
+      name
+      id
+    }
+  }
+}
+    <!-- Part #2 -->
+{
+  person(id: "cGVvcGxlOjE=") {
+    name
+    homeworld {
+      name
+    }
+    starshipConnection{
+      starships{
+        name
+      }
+    }
+    filmConnection{
+      films {
+        title
+      }
+    }
+  }
+}
+2. 
+{
+  allPeople(first: 5){
+    people{
+      name
+      homeworld{
+        name
+        population
+      }
+    }
+  }
+}
+3. 
+{
+  allVehicles(first: 3){
+    vehicles{
+      name
+      pilotConnection{
+        pilots {
+          name
+          species {
+            name
+          }
+        }
+      }
+    }
+  }
+}
+4. 
+{
+  allFilms(first: 3) {
+    films{
+      title
+      characterConnection{
+        characters{
+          name
+        }
+      }
+      planetConnection{
+        planets{
+          name
+        }
+      }
+      starshipConnection{
+        starships{
+          name
+        }
+      }
+    }
+  }
+}
